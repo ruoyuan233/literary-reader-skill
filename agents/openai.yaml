@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literary Reader"
+  short_description: "Read and format local literary works"
+  default_prompt: "Use $literary-reader to read, analyze, compare, or format my local literary works."

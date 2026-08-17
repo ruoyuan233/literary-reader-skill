@@ -1,0 +1,13 @@
+# Local literary workspaces and private content
+作品集/
+等死/
+文章上下文/
+备份/
+*.docx
+~$*
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
